@@ -9,9 +9,10 @@ $( document ).ready(function() {
     $("#about-me").html(paragraphs.join(""));
     });
 
-    if ($('.active-page').attr('id') == "portfolio") {
-        load_portfolio()
-    }
+    // if ($('.active-page').attr('id') == "portfolio") {
+    //     load_portfolio()
+    // }
+    load_portfolio()
 });
 
 function set_page(page, btn) {
@@ -20,9 +21,14 @@ function set_page(page, btn) {
     $(btn).addClass("selected")
     $(".active-page").removeClass("active-page")
     $(`#${page}`).addClass("active-page")
+
+    // if ($('.active-page').attr('id') == "portfolio") {
+    //     load_portfolio()
+    // }
 }
 
 function load_portfolio() {
+    // $("#portfolio").empty()
     $.get("show-cases.json", function(data) {
         $.each(data.show_cases, function (key, obj) { 
             var show_case_container = $(`
@@ -37,6 +43,10 @@ function load_portfolio() {
                         <video class="show-case-element show-case-media" autoplay loop muted playsinline>
                             <source src="${media_src}" type="video/mp4">
                         </video>
+                    `)
+                } else {
+                    show_case_container.append(`
+                        <img class="show-case-element show-case-media" autoplay loop muted playsinline src="images/bunnings.png">    
                     `)
                 }
             });
