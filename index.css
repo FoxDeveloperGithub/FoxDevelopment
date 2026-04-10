@@ -100,7 +100,7 @@ body {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 10px;
+    gap: 20px;
 }
 
 .show-case-element {
@@ -113,6 +113,7 @@ body {
 .script-title {
     font-size: 35px;
     font-weight: 800;
+    
 }
 
 .script-description {
@@ -123,4 +124,12 @@ body {
 .show-case-media {
     width: 1200;
     height: auto;
+}
+
+.show-case-item-gap {
+    width: 80%;
+    height: 2;
+    border-radius: 100px;
+    background-color: rgb(202, 200, 200);
+    margin: 50px;
 }

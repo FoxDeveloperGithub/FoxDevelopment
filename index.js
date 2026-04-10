@@ -50,7 +50,7 @@ function load_portfolio() {
                     `)
                 }
             });
-
+            show_case_container.append('<div class="show-case-item-gap"></div>')
             $("#portfolio").append(show_case_container)
             
 
