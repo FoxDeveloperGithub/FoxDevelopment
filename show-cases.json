@@ -1,0 +1,14 @@
+{
+    "show_cases": [
+        {
+            "title": "Inventory",
+            "description": "Features:<br>- glovebox, boot, stashes, lockers and ground/dropped inventories   <br>- Visual customisations<br>- Weight<br>- Easy to add, usable items with full control over their use<br>- Extremely optimised<br>- Configurable slot limits depending on the inventory type",
+            "media": ["images/inventory.mp4"]
+        },
+        {
+            "title": "Inventory",
+            "description": "Features:<br>- glovebox, boot, stashes, lockers and ground/dropped inventories   <br>- Visual customisations<br>- Weight<br>- Easy to add, usable items with full control over their use<br>- Extremely optimised<br>- Configurable slot limits depending on the inventory type",
+            "media": ["images/inventory.mp4", "images/inventory.mp4"]
+        }
+    ]
+}
