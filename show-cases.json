@@ -2,7 +2,7 @@
     "show_cases": [
         {
             "title": "Inventory",
-            "description": "Features:<br>- glovebox, boot, stashes, lockers and ground/dropped inventories   <br>- Visual customisations<br>- Weight<br>- Easy to add, usable items with full control over their use<br>- Extremely optimised<br>- Configurable slot limits depending on the inventory type<br>- - Server side anti-cheat checks",
+            "description": "Features:<br>- glovebox, boot, stashes, lockers and ground/dropped inventories   <br>- Visual customisations<br>- Weight<br>- Easy to add, usable items with full control over their use<br>- Extremely optimised<br>- Configurable slot limits depending on the inventory type<br>- Server side anti-cheat checks",
             "media": ["images/inventory.mp4"]
         },
         {
@@ -13,7 +13,17 @@
         {
             "title": "Banking",
             "description": "Features:<br>- ATM<br>- Physical atm card with metadata<br>- Transaction History<br>- Unlimited accounts per character<br>- Transfer between accounts with ease<br>- Runs at 0.00ms when away from banks/atms<br>- Runs between 0.01ms and 0.02ms when next to a bank/atm<br>- Server side anti-cheat checks",
-            "media": ["images/banking.mp4", "images/atm.mp4", "images/bunnings.png"]
+            "media": ["images/banking.mp4", "images/atm.mp4"]
+        },
+        {
+            "title": "Licenses",
+            "description": "Features:<br>- Easy to integrate with qb-cityhall<br> - Unique and persistant data attatched to physical cards<br>- Mugshot of the character",
+            "media": ["images/licenses.png"]
+        },
+        {
+            "title": "Dispatch",
+            "description": "",
+            "media": ["images/dispatch.mp4"]
         }
     ]
 }

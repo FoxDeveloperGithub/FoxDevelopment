@@ -46,7 +46,7 @@ function load_portfolio() {
                     `)
                 } else {
                     show_case_container.append(`
-                        <img class="show-case-element show-case-media" autoplay loop muted playsinline src="images/bunnings.png">    
+                        <img class="show-case-element show-case-media" autoplay loop muted playsinline src="${media_src}">    
                     `)
                 }
             });
