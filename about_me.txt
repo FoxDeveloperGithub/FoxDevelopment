@@ -1,0 +1,33 @@
+My name is Harry, a 20-year-old developer with a strong passion for programming and systems development. I’ve been actively working with FiveM since 2022, with an estimated 2,500–3,000+ hours of development experience.
+
+I started out as a hobby developer, creating scripts and resources for personal use and experimentation. In April 2024, I joined the PhoenixRP development team (now closed), where I worked closely with the owner and a small team to help build and maintain the server’s core systems. My work included developing new features, rewriting and optimising existing code, and debugging complex issues.
+
+Alongside FiveM development, I also built and maintained the server’s Discord bot and website, integrating all three systems to support features such as donations, in-game supporter management, staff tools, and detailed logging systems. This work gave me strong experience in Lua, JavaScript, and HTML/CSS.
+
+Outside of FiveM, I’ve been exploring game development using the Godot engine since April 2025, where I’ve been building small games and development tools.
+
+I also have experience in community moderation, having been part of the PhoenixRP staff team. This involved handling tickets, resolving conflicts, identifying malicious behaviour through logs, and enforcing community standards.My name is Harry, a 20-year-old developer with a strong passion for programming and systems development. I’ve been actively working with FiveM since 2022, with an estimated 2,500–3,000+ hours of development experience.
+
+I started out as a hobby developer, creating scripts and resources for personal use and experimentation. In April 2024, I joined the PhoenixRP development team (now closed), where I worked closely with the owner and a small team to help build and maintain the server’s core systems. My work included developing new features, rewriting and optimising existing code, and debugging complex issues.
+
+Alongside FiveM development, I also built and maintained the server’s Discord bot and website, integrating all three systems to support features such as donations, in-game supporter management, staff tools, and detailed logging systems. This work gave me strong experience in Lua, JavaScript, and HTML/CSS.
+
+Outside of FiveM, I’ve been exploring game development using the Godot engine since April 2025, where I’ve been building small games and development tools.
+
+I also have experience in community moderation, having been part of the PhoenixRP staff team. This involved handling tickets, resolving conflicts, identifying malicious behaviour through logs, and enforcing community standards.My name is Harry, a 20-year-old developer with a strong passion for programming and systems development. I’ve been actively working with FiveM since 2022, with an estimated 2,500–3,000+ hours of development experience.
+
+I started out as a hobby developer, creating scripts and resources for personal use and experimentation. In April 2024, I joined the PhoenixRP development team (now closed), where I worked closely with the owner and a small team to help build and maintain the server’s core systems. My work included developing new features, rewriting and optimising existing code, and debugging complex issues.
+
+Alongside FiveM development, I also built and maintained the server’s Discord bot and website, integrating all three systems to support features such as donations, in-game supporter management, staff tools, and detailed logging systems. This work gave me strong experience in Lua, JavaScript, and HTML/CSS.
+
+Outside of FiveM, I’ve been exploring game development using the Godot engine since April 2025, where I’ve been building small games and development tools.
+
+I also have experience in community moderation, having been part of the PhoenixRP staff team. This involved handling tickets, resolving conflicts, identifying malicious behaviour through logs, and enforcing community standards.My name is Harry, a 20-year-old developer with a strong passion for programming and systems development. I’ve been actively working with FiveM since 2022, with an estimated 2,500–3,000+ hours of development experience.
+
+I started out as a hobby developer, creating scripts and resources for personal use and experimentation. In April 2024, I joined the PhoenixRP development team (now closed), where I worked closely with the owner and a small team to help build and maintain the server’s core systems. My work included developing new features, rewriting and optimising existing code, and debugging complex issues.
+
+Alongside FiveM development, I also built and maintained the server’s Discord bot and website, integrating all three systems to support features such as donations, in-game supporter management, staff tools, and detailed logging systems. This work gave me strong experience in Lua, JavaScript, and HTML/CSS.
+
+Outside of FiveM, I’ve been exploring game development using the Godot engine since April 2025, where I’ve been building small games and development tools.
+
+I also have experience in community moderation, having been part of the PhoenixRP staff team. This involved handling tickets, resolving conflicts, identifying malicious behaviour through logs, and enforcing community standards.

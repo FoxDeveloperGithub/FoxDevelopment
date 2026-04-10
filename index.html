@@ -1,0 +1,31 @@
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="index.css" type="text/css">
+	<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+	<script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.4/jquery-ui.min.js" type="text/javascript"></script>  
+	<script src="https://kit.fontawesome.com/46a06d03f4.js" crossorigin="anonymous"></script>
+	<script defer src="index.js"></script>
+</head>
+<body>
+	<section id="banner">
+        <span id="title-text">FoxDevelopment</span>
+        <div id="banner-buttons">
+            <span class="banner-button" onmouseup="set_page('about-me', this)">About me</span>
+            <span id="page-portfolio" class="banner-button selected" onmouseup="set_page('portfolio', this)">Portfolio</span>
+        </div>
+    </section>
+    <div id="page-container">
+        <section id="about-me" class="page"></section>
+        <section id="portfolio" class="page active-page">
+            <div class="show-case-container">
+                <span class="show-case-element script-title">Inventory</span>
+                <span class="show-case-element script-description">this is a description</spam>
+                <img class="show-case-element" src="images/inventory.gif" alt="">
+                
+            </div>
+            
+
+        </section>
+    </div>
+</body>
+</html>

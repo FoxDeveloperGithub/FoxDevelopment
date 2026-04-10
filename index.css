@@ -1,0 +1,120 @@
+@font-face {
+    font-family: 'Bunken_Tech_Sans_SC_Wide_Bold'; 
+    src: url('fonts/bunkentechsansscwide-bold.ttf') format('tff'), 
+        url('fonts/bunkentechsansscwide-bold.woff') format('woff');
+
+    font-weight: bolder; 
+    font-style: normal;  
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+body {
+    background-color: #121314;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+#banner {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.507);
+}
+
+#title-text {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 40px;
+    font-weight: bold;
+
+}
+
+#banner-buttons {
+    margin-left: 20px
+}
+
+.banner-button {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 25px;
+    font-weight: bold;
+    padding: 10px 15px 10px 15px;
+    border-radius: 15px;
+}
+
+.banner-button:hover {
+    /* background-color: #232425; */
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.507);
+}
+
+.banner-button.selected {
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.507);
+}
+
+#about-me {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-size: 17px;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.page {
+    display: none;
+    color: white;
+    font-family: 'Poppins', sans-serif;
+
+    padding: 40px;
+    box-sizing: border-box;
+    height: 100%;
+}
+
+.active-page {
+    display: block !important;
+}
+
+#page-container {
+    flex: 1;
+    position: relative;
+}
+
+#portfilio {
+    display: flex;
+    flex-direction: column;
+}
+
+.show-case-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.show-case-element {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.script-title {
+    font-size: 35px;
+    font-weight: 800;
+}
+
+.script-description {
+    font-size: 18px;
+    font-weight: 100;
+}
