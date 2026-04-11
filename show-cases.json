@@ -27,8 +27,13 @@
         },
         {
             "title": "Menu",
-            "description": "Features:<br>- Automated events<br>- Easy to setup exports for custom events<br>- Active call list<br>- Archived call history<br>- Ability to re-activate a call from the archived list<br>- In depth default data included in events<br> - Easy to add additional data to events<br> - Priority/duress events triggered by easy to access buttons and commands<br>- Call history is saved server side, so disconnecting doesn't mean losing access to calls<br>- Blips on the map<br>- Cross department call outs (sent individually to each department)<br>- Configurable sounds for events",
+            "description": "Features:<br>- Extremely easy to create menus<br>- Lots of options including sub menus, sliders, checkboxes and on menu open and close functionality<br>- Meta data saved uniquely to menu items<br>- Menu items can call functions, trigger client and server events and callbacks for on select and on change events<br>- Arrow, return and enter keys to navigate the menus",
             "media": ["images/menu.mp4"]
+        },
+        {
+            "title": "Job Announcement",
+            "description": "Features:<br>- Can create an automated announcement from seperate scripts<br>- Command to push out an annnouncement limited to the configured jobs<br>- Easy to configure jobs",
+            "media": ["images/jobannouncement.mp4"]
         }
     ]
 }
