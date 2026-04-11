@@ -31,7 +31,7 @@ function load_portfolio() {
     // $("#portfolio").empty()
     $.get("show-cases.json", function(data) {
         $.each(data.show_cases, function (key, obj) { 
-            if (!obj.title.includes("Job Announcement")) {
+            if (!obj.title.includes("Bin Searching")) {
                 return true
             }
             var show_case_container = $(`
