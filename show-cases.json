@@ -38,7 +38,12 @@
         {
             "title": "Bin Searching",
             "description": "Features:<br>- Extremely optimal - runs between 0.00 and 0.01ms<br>- Configurable settings<br>- Easy to add searchable bin models<br> - Easy to customise loot pool thats unique to a models type (bin, dumpster, scrapped vehicles, and easy to add more 'types')<br>- Data stored server side, so players can't disconnect and rejoin to void their total 'weight limit'.<br>- Strict security measures to make exploiting impossible<br>- Configurable weight limit. The weight limit is the sum weight of all loot collected between server restarts. ",
-            "media": ["images/binsearching.mp4", "bin_searching_config.png"]
+            "media": ["images/binsearching.mp4", "images/bin_searching_config.png"]
+        },
+        {
+            "title": "Store Robbery",
+            "description": "Features:<br>- Extremely optimal - runs between 0.00 and 0.01ms<br>- Configurable settings<br>- Easy to add searchable bin models<br> - Easy to customise loot pool thats unique to a models type (bin, dumpster, scrapped vehicles, and easy to add more 'types')<br>- Data stored server side, so players can't disconnect and rejoin to void their total 'weight limit'.<br>- Strict security measures to make exploiting impossible<br>- Configurable weight limit. The weight limit is the sum weight of all loot collected between server restarts. ",
+            "media": [""]
         }
     ]
 }
