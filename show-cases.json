@@ -22,7 +22,7 @@
         },
         {
             "title": "Dispatch",
-            "description": "Features:<br>- Automated events<br>- Easy to setup exports for custom events<br>- Active call list<br>- Archived call history<br>- Ability to re-activate a call from the archived list<br>- In depth default data included in events<br> - Easy to add additional data to events<br> - Priority/duress events triggered by easy to access buttons and commands<br>- Call history is saved server side, so disconnecting doesn't mean losing access to calls<br>- Blips on the map<br>- Cross department call outs (sent individually to each department)<br>- Configurable sounds for events",
+            "description": "Features:<br>- Automated events<br>- Easy to setup exports for custom events<br>- Active call list<br>- Archived call history<br>- Ability to re-activate a call from the archived list<br>- In depth default data included in events<br> - Easy to add additional data to events<br> - Priority/duress events triggered by easy to access buttons and commands<br>- Call history is saved server side, so disconnecting doesn't mean losing access to calls<br>- Blips on the map<br>- Cross department call outs (sent individually to each department)<br>- Configurable sounds for events<br>- Auto archive call after a configurable time",
             "media": ["images/dispatch.mp4", "images/dispatch_list.png", "images/archive_dispatch.png"]
         },
         {
