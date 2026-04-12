@@ -31,9 +31,9 @@ function load_portfolio() {
     // $("#portfolio").empty()
     $.get("show-cases.json", function(data) {
         $.each(data.show_cases, function (key, obj) { 
-            // if (!obj.title.includes("IDS")) {
-            //     return true
-            // }
+            if (!obj.title.includes("Laundromat")) {
+                return true
+            }
             var show_case_container = $(`
                 <div class="show-case-container">
                     <span class="show-case-element script-title">${obj.title}</span>

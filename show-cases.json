@@ -44,6 +44,11 @@
             "title": "IDS",
             "description": "Features:<br>- Displays overhead ids for all players within 50 metres of the player triggering it (configurable)<br>- Creates a ghost ped for players that have disconnected within 10 seconds (configurable) and displays the reason for dropping<br>- Warns the player about misuse<br>- Alerts all admins of the player using ids<br>- If using FiveGuard Anti Cheat it'll record the players screen and send it to Discord. You can configure to do this with your own Anti Cheat<br>- Can configure to use your logging systems for in depth logs including screen-shots and screen-recordings",
             "media": ["images/ids.mp4"]
+        },
+        {
+            "title": "Chop Shop",
+            "description": "Features:<br>- Configurable loot pool<br>- Easy to add, remove or change locations for vehicle spawns, chop shops and the 'starter' ped<br>- Strict security measures to make exploiting impossible and attempts detectable<br>- Easy to setup with your logging systems<br>- Easy to setup and configure for your dispatch system",
+            "media": ["images/chop_shop"]
         }
     ]
 }
