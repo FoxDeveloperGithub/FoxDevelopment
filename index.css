@@ -122,7 +122,8 @@ body {
 }
 
 .show-case-media {
-    width: 1200;
+    width: auto;
+    max-width: 1200px;
     height: auto;
 }
 

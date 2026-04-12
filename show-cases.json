@@ -36,6 +36,11 @@
             "media": ["images/jobannouncement.mp4"]
         },
         {
+            "title": "Zones",
+            "description": "Features:<br>- In game customisable zones<br>- Restrict to defined jobs<br>- (Optional) Blockout all ai peds and vehicles<br>- (Optional) Set a speed limit that ai vehicles will obey<br>- 3 different zone types<br>- Static on screen notification warning the player they are in a zone and what restrictions apply<br>- Easy to setup with a job announcements/global notification resource<br>- Easy to setup with your logging sytem",
+            "media": ["images/redzone.mp4", "images/whitezone.mp4"]
+        },
+        {
             "title": "Bin Searching",
             "description": "Features:<br>- Extremely optimal - runs between 0.00 and 0.01ms<br>- Configurable settings<br>- Easy to add searchable bin models<br> - Easy to customise loot pool thats unique to a models type (bin, dumpster, scrapped vehicles, and easy to add more 'types')<br>- Data stored server side, so players can't disconnect and rejoin to void their total 'weight limit'.<br>- Strict security measures to make exploiting impossible<br>- Configurable weight limit. The weight limit is the sum weight of all loot collected between server restarts. ",
             "media": ["images/binsearching.mp4", "images/bin_searching_config.png"]
@@ -48,7 +53,12 @@
         {
             "title": "Chop Shop",
             "description": "Features:<br>- Configurable loot pool<br>- Easy to add, remove or change locations for vehicle spawns, chop shops and the 'starter' ped<br>- Strict security measures to make exploiting impossible and attempts detectable<br>- Easy to setup with your logging systems<br>- Easy to setup and configure for your dispatch system",
-            "media": ["images/chop_shop"]
+            "media": ["images/chop_shop.mp4"]
+        },
+        {
+            "title": "Laundromat",
+            "description": "Features:<br>- Launders dirty money and outputs clean cash<br>- Washing clothes actually cleans them, and the player, including washing off GSR<br>- Customisable laundering cycles<br>- Lots of configurable options to custome the script to your needs<br>- Easy to setup with your phones email system<br>- Easy to setup with your logging system<br>- Strict security measures making exploiting impossible and attempts detectable<br>- Police cannot interact with the illegal side of the operations (Configurable)<br>- After a configurable duration, other players can steal the washed money",
+            "media": ["images/laundromat.mp4", "images/wash_clothes.mp4", "images/laundromat_config.png"]
         }
     ]
 }
